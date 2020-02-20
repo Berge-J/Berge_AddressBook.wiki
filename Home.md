@@ -37,6 +37,6 @@ Work Instance 4:
 ![](https://i.imgur.com/YutkXvh.png)![](https://i.imgur.com/vlhfn40.png)
 
 **Commit History:**
-![](https://i.imgur.com/ZwQ3Fcb.png)
+![](https://i.imgur.com/IsZmzL2.png)
 
 **Demonstration:** [https://youtu.be/nnJczScbBIQ](https://youtu.be/nnJczScbBIQ)
