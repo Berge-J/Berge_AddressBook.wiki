@@ -8,12 +8,25 @@ The current classes are as follows:
 * AddressEntry - This class contains variables for each of the pieces of information needed for an AddressEntry. Each variable has a corresponding set and get function, and there is also a function called toString, for formatting output of entries for listing.
 * Menu - This class contains a function for the main user interface menu, and the functions that support it. A switch statement controls which function to call to manipulate the AddressBook. The menu functions call functions from the AddressBook class to modify AddressEntry objects. There are also prompt functions for use in entering new AddressEntry objects line by line.
 
-**Javadoc:** http://csweb01.csueastbay.edu/~ai7565/com/company/package-summary.html
+**Javadoc:** [http://csweb01.csueastbay.edu/~ai7565/com/company/package-summary.html](http://csweb01.csueastbay.edu/~ai7565/com/company/package-summary.html)
 
 **UML Diagram:**
 ![](https://i.imgur.com/0RpL4qI.png)
 
 **Working Screenshots:**
+
 Work Instance 1:
 
-![](https://i.imgur.com/cpgm2FT.png)![](https://i.imgur.com/fPzOqSP.png)![](https://i.imgur.com/Cj7YWXp.png)![](https://i.imgur.com/Cj7YWXp.png)
+![](https://i.imgur.com/cpgm2FT.png)![](https://i.imgur.com/fPzOqSP.png)
+
+![](https://i.imgur.com/FHdy64R.png)![](https://i.imgur.com/Cj7YWXp.png)
+
+Work Instance 2:
+
+![](https://i.imgur.com/mBMZdiF.png)![](https://i.imgur.com/t9M7FzH.png)
+![](https://i.imgur.com/pLiX36l.png)![](https://i.imgur.com/btSzbq5.png)
+
+Work Instance 3:
+
+![](https://i.imgur.com/gUOppCd.png)![](https://i.imgur.com/47aj2Y6.png)
+![](https://i.imgur.com/Lyz7a9Y.png)![](https://i.imgur.com/fLfyjk3.png)
